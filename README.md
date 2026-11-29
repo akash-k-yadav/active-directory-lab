@@ -23,3 +23,25 @@ Built in VirtualBox. Domain: `kerneltech.internal`
 ## Contents
 
 - [environment.md](environment.md): lab diagram, how the domain was built, proof it works, OU and group layout, fictional users, tools
+
+## How Each Ticket Is Written
+
+Every ticket in this repo follows the same structure, so it reads like a real help desk record and is easy to scan.
+
+| Section | Purpose |
+|---|---|
+| **Summary** | One or two lines on what was requested and what was done |
+| **Ticket in Spiceworks** | The original request as a screenshot, the key details given, and the setup steps (assignee, category, tasks) |
+| **Work steps** (for example, creating the account, checking details) | The actions taken in the lab, in order, each with an annotated screenshot |
+| **Closing the ticket** | The note sent to the user, with tasks marked done and time logged |
+| **Verification (lab only)** | Proof that the fix works. It is only for the lab and is not part of a real ticket workflow |
+| **Result** | A one-line outcome |
+
+
+
+## Ticket Index
+
+| # | Ticket | Spiceworks ID | Summary |
+|---|---|---|---|
+| 1 | [New user account](./Ticket-01.md) | #9 | Created an AD account for a new HR hire, set the password to change at first sign-in, filled in the user details, and added the user to `GG_HR` for shared folder access |
+| 2 | [Password Reset](./Ticket-02.md) | #10 | Verified the requester's identity, reset the password , and forced a password change at next sign-in |
