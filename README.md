@@ -43,5 +43,5 @@ Every ticket in this repo follows the same structure, so it reads like a real he
 
 | # | Ticket | Spiceworks ID | Summary |
 |---|---|---|---|
-| 1 | [New user account](./Ticket-01.md) | #9 | Created an AD account for a new HR hire, set the password to change at first sign-in, filled in the user details, and added the user to `GG_HR` for shared folder access |
-| 2 | [Password Reset](./Ticket-02.md) | #10 | Verified the requester's identity, reset the password , and forced a password change at next sign-in |
+| 1 | [New user account](/Tickets/01_new-hire-account.md) | #9 | Created an AD account for a new HR hire, set the password to change at first sign-in, filled in the user details, and added the user to `GG_HR` for shared folder access |
+| 2 | [Password Reset](/Tickets/02_password-reset-verfication.md) | #10 | Verified the requester's identity, reset the password , and forced a password change at next sign-in |
