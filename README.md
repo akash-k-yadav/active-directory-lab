@@ -45,3 +45,4 @@ Every ticket in this repo follows the same structure, so it reads like a real he
 |---|---|---|---|
 | 1 | [New user account](/Tickets/01_new-hire-account.md) | #9 | Created an AD account for a new HR hire, set the password to change at first sign-in, filled in the user details, and added the user to `GG_HR` for shared folder access |
 | 2 | [Password Reset](/Tickets/02_password-reset-verfication.md) | #10 | Verified the requester's identity, reset the password , and forced a password change at next sign-in |
+| 3 | [New computer domain join](./03_new-computer-domain-join.md) | #11 | Set up a new workstation, joined it to the domain, moved its computer object into the Sales Computers OU, and verified a domain sign-in |
